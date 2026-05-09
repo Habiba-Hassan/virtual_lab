@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>RR vs SRTF Scheduler</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+    <h1>Round Robin vs SRTF Scheduler</h1>
+
+    <div class="input-section">
+
+        <h2>Input Panel</h2>
+
+        <textarea id="processData" rows="8" placeholder="Enter:
+ID,Arrival,Burst
+
+Example:
+1,0,5
+2,1,3
+3,2,8"></textarea>
+
+        <input type="number" id="quantum" placeholder="Enter Quantum">
+
+        <button onclick="runSimulation()">Run Simulation</button>
+        <div class="scenario-buttons">
+
+    <button onclick="loadScenario('A')">
+        Scenario Basic mixed workload
+    </button>
+
+    <button onclick="loadScenario('B')">
+        Scenario Quantum sensitivity
+    </button>
+
+    <button onclick="loadScenario('C')">
+        Scenario Short-job-heavy
+    </button>
+
+    <button onclick="loadScenario('D')">
+        Scenario Fairness case
+    </button>
+
+    <button onclick="loadScenario('E')">
+        Scenario Validation case
+    </button>
+
+</div>
+    </div>
+
+    <div id="resultsArea" style="display:none;">
+
+        <h2>Ready Queue View (RR)</h2>
+        <div id="readyQueue" class="queue"></div>
+
+        <div class="section">
+            <h2>SRTF Gantt Chart</h2>
+            <div id="srtfGantt" class="gantt"></div>
+
+            <table id="srtfTable">
+                <thead>
+                <tr>
+                    <th>Process</th><th>AT</th><th>BT</th>
+                    <th>WT</th><th>TAT</th><th>RT</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Round Robin Gantt Chart</h2>
+            <div id="rrGantt" class="gantt"></div>
+
+            <table id="rrTable">
+                <thead>
+                <tr>
+                    <th>Process</th><th>AT</th><th>BT</th>
+                    <th>WT</th><th>TAT</th><th>RT</th>
+                </tr>
+                </thead>
+                <tbody></tbody>
+            </table>
+        </div>
+
+        <div class="section">
+            <h2>Comparison Summary</h2>
+            <div id="comparisonText"></div>
+        </div>
+
+        <div class="section">
+            <h2>Final Conclusion</h2>
+            <div id="finalConclusion"></div>
+        </div>
+
+    </div>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>

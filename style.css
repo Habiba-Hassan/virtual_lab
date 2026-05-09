@@ -1,0 +1,154 @@
+body{
+    font-family: Arial, sans-serif;
+    margin:0;
+    padding:20px;
+    background:#0f121c;
+    color:#e5e7eb;
+}
+
+.container{
+    max-width:1100px;
+    margin:auto;
+    background:#161a26;
+    padding:25px;
+    border-radius:12px;
+    border:1px solid #262b3a;
+    box-shadow:0 8px 20px rgba(0,0,0,0.4);
+}
+
+h1{
+    text-align:center;
+    color:#dadadc;
+}
+
+h2{
+    color:#cbd5e1;
+    border-left:4px solid #7dd3fc;
+    padding-left:10px;
+    margin-top:25px;
+}
+
+textarea, input{
+    width:100%;
+    padding:10px;
+    margin-top:10px;
+    background:#111522;
+    border:1px solid #2a3142;
+    border-radius:6px;
+    color:#e5e7eb;
+    font-size:14px;
+}
+
+textarea:focus, input:focus{
+    outline:none;
+    border-color:#7dd3fc;
+}
+
+button{
+    margin-top:15px;
+    padding:10px 18px;
+    background:#0a0b0d;
+    color:white;
+    border:none;
+    border-radius:6px;
+    cursor:pointer;
+    transition:0.2s ease;
+}
+
+button:hover{
+    background:#4c4e4e;
+}
+
+.section{
+    margin-top:30px;
+}
+
+table{
+    width:100%;
+    margin-top:15px;
+    border-collapse:collapse;
+    border-radius:8px;
+    overflow:hidden;
+    background:#111522;
+}
+
+th, td{
+    border:1px solid #2a3142;
+    padding:8px;
+    text-align:center;
+    font-size:14px;
+}
+
+th{
+    background:#1f2433;
+    color:#7dd3fc;
+}
+
+.gantt{
+    display:flex;
+    margin-top:15px;
+    min-height:55px;
+    overflow-x:auto;
+    background:#111522;
+    border:1px solid #2a3142;
+    border-radius:6px;
+}
+
+.gantt-block{
+    min-width:45px;
+    height:55px;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    font-weight:bold;
+    color:white;
+    border-right:1px solid #1f2433;
+}
+
+.queue{
+    margin-top:10px;
+    padding:10px;
+    background:#111522;
+    border:1px solid #2a3142;
+    border-radius:6px;
+    font-size:14px;
+    color:#cbd5e1;
+}
+.gantt-wrapper{
+    display:flex;
+    flex-direction:column;
+    align-items:center;
+    position:relative;
+}
+
+.time-label{
+    font-size:12px;
+    margin-top:4px;
+    color:#cbd5e1;
+}
+
+.final-time{
+    position:absolute;
+    right:-8px;
+    bottom:-18px;
+}
+.scenario-buttons{
+    display:flex;
+    flex-wrap:wrap;
+    gap:10px;
+    margin-top:15px;
+}
+
+.scenario-buttons button{
+    background:#1f2433;
+    border:1px solid #2a3142;
+}
+
+.scenario-buttons button:hover{
+    background:#374151;
+}
+.avg-row{
+    background:#1f2937;
+    color:#7dd3fc;
+    font-weight:bold;
+}
